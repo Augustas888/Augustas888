@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>GPS Tracker · Europe (C++)</title>
+  <link rel="stylesheet"
+        href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+        crossorigin="" />
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <aside class="panel">
+    <header>
+      <div class="logo">
+        <span class="dot"></span>
+        <h1>EuroTrack <small>· C++</small></h1>
+      </div>
+      <p class="sub">High-precision GPS, bounded to the European continent.</p>
+    </header>
+
+    <section class="stats">
+      <div><span class="k">Latitude</span><span class="v" id="lat">—</span></div>
+      <div><span class="k">Longitude</span><span class="v" id="lon">—</span></div>
+      <div><span class="k">Accuracy</span><span class="v" id="acc">—</span></div>
+      <div><span class="k">Speed</span><span class="v" id="spd">—</span></div>
+      <div><span class="k">Heading</span><span class="v" id="hdg">—</span></div>
+      <div><span class="k">Distance</span><span class="v" id="dst">0 m</span></div>
+      <div><span class="k">Source</span><span class="v" id="src">—</span></div>
+      <div><span class="k">Status</span><span class="v" id="sta">idle</span></div>
+    </section>
+
+    <section class="controls">
+      <button id="start" class="primary">Start tracking</button>
+      <button id="stop" disabled>Stop</button>
+      <button id="clear">Clear track</button>
+    </section>
+
+    <footer>
+      <p>Bounded by lat 34.5°–71.5°, lon −25°–45°.</p>
+    </footer>
+  </aside>
+
+  <main id="map"></main>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+          integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+          crossorigin=""></script>
+  <script src="/static/app.js"></script>
+</body>
+</html>
